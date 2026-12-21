@@ -30,7 +30,7 @@ jobs:
         run: python preprocessing/automate_Alif-Masrur.py
 
       - name: Upload preprocessed dataset artifact
-        uses: actions/upload-artifact$v4
+        uses: actions/upload-artifact@v4
         with:
           name: ai4i2020_preprocessed-dataset
           path: preprocessing/ai4i2020_preprocessing/ai4i2020_preprocessed.csv
